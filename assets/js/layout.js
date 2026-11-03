@@ -72,6 +72,7 @@
           '<a href="' + BASE + 'privacy/index.html" class="footer__link" data-i18n="footer_privacy">Privacy policy</a>' +
           '<a href="' + BASE + 'cookies/index.html" class="footer__link" data-i18n="footer_cookie">Cookie Policy</a>' +
           '<a href="' + BASE + 'legal-notice/index.html" class="footer__link" data-i18n="footer_notice">Legal Notice</a>' +
+          '<a href="' + BASE + 'delete-account/index.html" class="footer__link" data-i18n="footer_delete">Delete account</a>' +
           '<button type="button" class="footer__link footer__link--btn" data-cc-open data-i18n="footer_cookie_settings">Cookie settings</button>' +
         '</nav>' +
         '<div class="footer__col">' +

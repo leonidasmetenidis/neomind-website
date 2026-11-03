@@ -94,6 +94,7 @@ const translations = {
     footer_privacy: 'Datenschutzerklärung',
     footer_cookie: 'Cookie-Richtlinie',
     footer_notice: 'Impressum',
+    footer_delete: 'Konto löschen',
     footer_getapp: 'App holen',
     footer_copyright: '© Neomind. Alle Rechte vorbehalten.',
     footer_cookie_settings: 'Cookie-Einstellungen',
