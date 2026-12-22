@@ -779,8 +779,8 @@ window.LEGAL_CONTENT = {
   terms: {
     meta: {
       updated: {
-        en: 'Last updated: 22 December 2026 · Effective date: 22 December 2026',
-        de: 'Zuletzt aktualisiert: 22. Dezember 2026 · Gültig ab: 22. Dezember 2026',
+        en: 'Last updated: 23 December 2026 · Effective date: 23 December 2026',
+        de: 'Zuletzt aktualisiert: 23. Dezember 2026 · Gültig ab: 23. Dezember 2026',
       },
       note: {
         en: 'These Terms of Service form a contractual document that governs your use of the Neomind app. They have been drafted to align with German and EU consumer law. Where these Terms conflict with mandatory consumer protection rights granted to you by the law of your country of residence in the European Union, those mandatory rights take precedence.',
@@ -793,7 +793,7 @@ window.LEGAL_CONTENT = {
           head: '1. Scope and Provider',
           body: `<p>1.1 These Terms of Service ("Terms") govern the contractual relationship between you ("you", "the user") and the provider of the Neomind mobile application and related services ("Neomind", "we", "us", "our") regarding your use of the Neomind app and all associated content, features, and functionality (together, the "Service").</p>
 <p>1.2 The Service is provided by:</p>
-<p>Leonidas Metenidis<br>Business designation: Neomind<br>Saligstraße 10, 63069 Offenbach am Main, Germany<br><br>Sole proprietor (Einzelunternehmer), not entered in the commercial register. Small business within the meaning of Section 19 of the German VAT Act (Kleinunternehmerregelung, § 19 UStG); no value-added tax is charged.<br><br>Email: <a href="mailto:neomind.help@gmail.com">neomind.help@gmail.com</a><br>Website: <a href="https://getneomind.com">https://getneomind.com</a></p>
+<p>Leonidas Metenidis<br>Business designation: Neomind<br>Saligstraße 10, 63069 Offenbach am Main, Germany<br><br>Sole proprietor (Einzelunternehmer), not entered in the commercial register.<br><br>Email: <a href="mailto:neomind.help@gmail.com">neomind.help@gmail.com</a><br>Website: <a href="https://getneomind.com">https://getneomind.com</a></p>
 <p>1.3 These Terms apply in their version valid at the time the contract is concluded. By creating an account or otherwise using the Service, you agree to these Terms. We do not recognise any conflicting or deviating terms of the user unless we have expressly agreed to them in writing.</p>
 <p>1.4 The Service is offered in English and German. In the event of any discrepancy between language versions of these Terms, the English version is the authoritative reference, without prejudice to mandatory rights granted to you in your own language by applicable consumer law.</p>`,
         },
@@ -801,7 +801,7 @@ window.LEGAL_CONTENT = {
           head: '1. Geltungsbereich und Anbieter',
           body: `<p>1.1 Diese Allgemeinen Geschäftsbedingungen („AGB") regeln das Vertragsverhältnis zwischen dir („du", „der Nutzer") und dem Anbieter der mobilen Neomind-Anwendung und der damit verbundenen Dienste („Neomind", „wir", „uns", „unser") hinsichtlich deiner Nutzung der Neomind-App und aller zugehörigen Inhalte, Funktionen und Funktionalitäten (zusammen der „Dienst").</p>
 <p>1.2 Der Dienst wird angeboten von:</p>
-<p>Leonidas Metenidis<br>Geschäftsbezeichnung: Neomind<br>Saligstraße 10, 63069 Offenbach am Main, Deutschland<br><br>Einzelunternehmer, nicht im Handelsregister eingetragen. Kleinunternehmer im Sinne von § 19 UStG (Kleinunternehmerregelung); es wird keine Umsatzsteuer berechnet.<br><br>E-Mail: <a href="mailto:neomind.help@gmail.com">neomind.help@gmail.com</a><br>Website: <a href="https://getneomind.com">https://getneomind.com</a></p>
+<p>Leonidas Metenidis<br>Geschäftsbezeichnung: Neomind<br>Saligstraße 10, 63069 Offenbach am Main, Deutschland<br><br>Einzelunternehmer, nicht im Handelsregister eingetragen.<br><br>E-Mail: <a href="mailto:neomind.help@gmail.com">neomind.help@gmail.com</a><br>Website: <a href="https://getneomind.com">https://getneomind.com</a></p>
 <p>1.3 Diese AGB gelten in ihrer zum Zeitpunkt des Vertragsschlusses gültigen Fassung. Mit der Erstellung eines Kontos oder der sonstigen Nutzung des Dienstes erklärst du dich mit diesen AGB einverstanden. Entgegenstehende oder abweichende Bedingungen des Nutzers erkennen wir nicht an, es sei denn, wir haben ihnen ausdrücklich schriftlich zugestimmt.</p>
 <p>1.4 Der Dienst wird in deutscher und englischer Sprache angeboten. Bei Abweichungen zwischen den Sprachfassungen dieser AGB ist die englische Fassung maßgeblich, unbeschadet zwingender Rechte, die dir das geltende Verbraucherrecht in deiner Sprache gewährt.</p>`,
         },
