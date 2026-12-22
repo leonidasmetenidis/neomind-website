@@ -89,11 +89,11 @@ window.FAQ_CONTENT = {
     {
       en: {
         q: 'Is there a free trial?',
-        a: "Yes. You can start a 3 day free trial of Neomind Premium to test everything it has to offer, with full access to all features. There's also a free plan with a few basic features, so you can keep using the app at no cost.",
+        a: "Yes. You can start a free trial of Neomind Premium on the yearly plan to test everything it has to offer, with full access to all features. The exact length of the trial is shown in the app before you start. There's also a free plan with a few basic features, so you can keep using the app at no cost.",
       },
       de: {
         q: 'Gibt es eine kostenlose Testphase?',
-        a: 'Ja. Du kannst eine 3-tägige kostenlose Testphase von Neomind Premium starten, um alles auszuprobieren, was es zu bieten hat, mit vollem Zugriff auf alle Funktionen. Es gibt außerdem einen kostenlosen Plan mit einigen Basisfunktionen, sodass du die App dauerhaft kostenlos nutzen kannst.',
+        a: 'Ja. Du kannst im Jahresplan eine kostenlose Testphase von Neomind Premium starten, um alles auszuprobieren, was es zu bieten hat, mit vollem Zugriff auf alle Funktionen. Wie lange die Testphase dauert, siehst du in der App, bevor du startest. Es gibt außerdem einen kostenlosen Plan mit einigen Basisfunktionen, sodass du die App dauerhaft kostenlos nutzen kannst.',
       },
     },
     {
